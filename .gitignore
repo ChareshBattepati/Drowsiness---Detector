@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Native/binaries (keep repo light)
+*.so
+*.dylib
+*.dll
+*.exe
+*.whl
+*.zip
+
+# Recordings/large media (optional)
+*.mp4
+*.mov
